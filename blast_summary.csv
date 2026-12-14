@@ -1,0 +1,9 @@
+Species,Accession,Identity %,E-value
+Homo sapiens,NM_000207.3,100.0,2.70401e-172
+Pan troglodytes,NM_001008996.2,100.0,2.70401e-172
+Mus musculus,NM_001185083.2,100.0,2.70401e-172
+Bos taurus,NM_001185126.1,100.0,5.59898e-164
+Gallus gallus,NM_205222.3,100.0,2.64124e-167
+Danio rerio,NM_131056.1,100.0,5.73569e-169
+Sus scrofa,NM_001109772.2,100.0,5.73569e-169
+Xenopus tropicalis,NM_001100236.1,100.0,1.21614e-165

@@ -1,0 +1,5 @@
+Domain,Human residues,Mean conservation
+Signal peptide,1-24,0.71
+B chain,25-54,0.91
+C-peptide,55-89,0.58
+A chain,90-110,0.9
