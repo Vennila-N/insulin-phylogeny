@@ -1,4 +1,3 @@
-# insulin-phylogeny
 # Insulin Gene Phylogeny: DNA vs Protein Trees
 
 Comparison of the insulin (INS) gene across 8 vertebrates, using sequence
