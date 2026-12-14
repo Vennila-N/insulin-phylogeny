@@ -29,9 +29,9 @@ sequences, and compare the resulting trees with the NCBI Taxonomy tree.
 7. Conservation plot by insulin domain
 
 ## Results
-![DNA tree](results/dna_tree.png)
-![Protein tree](results/protein_tree.png)
-![Conservation](results/conservation_plot.png)
+![DNA tree](dna_tree.png)
+![Protein tree](protein_tree.png)
+![Conservation](conservation_plot.png)
 
 - Human + chimp, mammals together, and pig + cow: strongly supported in both trees.
 - Mouse placement (DNA tree) and frog placement (protein tree) differ from
